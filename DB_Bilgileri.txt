@@ -1,0 +1,7 @@
+Veri Tabanı Adı: OgrenciIsleriDB
+
+Kullanıcı Adı : postgres,admin
+
+Şifre : 1234
+
+Host/Port: localhost:5432
